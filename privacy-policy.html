@@ -1,91 +1,101 @@
-<!doctype html>
-<html lang="ko">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>츄츄 매크로 개인정보처리방침</title>
-  <style>
-    :root { color-scheme: light; font-family: Arial, "Noto Sans KR", sans-serif; }
-    body { margin: 0; color: #212529; background: #f8f9fa; line-height: 1.7; }
-    main { box-sizing: border-box; max-width: 860px; margin: 0 auto; padding: 32px 20px 64px; }
-    article { padding: 28px; background: #fff; border-radius: 16px; box-shadow: 0 2px 12px #00000012; }
-    h1 { margin-top: 0; font-size: 2rem; }
-    h2 { margin-top: 2rem; font-size: 1.25rem; color: #0768d7; }
-    ul { padding-left: 1.4rem; }
-    a { color: #0768d7; overflow-wrap: anywhere; }
-    .meta { padding: 14px 16px; background: #f1f3f5; border-radius: 10px; }
-    @media (max-width: 600px) { main { padding: 16px 10px 40px; } article { padding: 20px 16px; } h1 { font-size: 1.6rem; } }
-  </style>
-</head>
-<body>
-<main>
-<article>
-  <h1>개인정보처리방침</h1>
-  <div class="meta">
-    <strong>시행일:</strong> 2026년 9월 10일<br>
-    <strong>앱 이름:</strong> 츄츄 매크로<br>
-    <strong>개발자:</strong> 주르륵<br>
-    <strong>문의:</strong> <a href="mailto:studio.jurureuk@gmail.com">studio.jurureuk@gmail.com</a>
-  </div>
-
-  <p>츄츄 매크로는 사용자가 직접 기록한 화면 터치 동작을 실행하고, 사용자가 선택한 화면 영역의 글자를 기기 안에서 인식하는 자동화 앱입니다. 본 방침은 앱이 접근·처리하는 정보와 그 이용 방법을 설명합니다.</p>
-
-  <h2>1. 앱이 기기 안에서 처리하는 정보</h2>
-  <p>앱은 다음 정보를 기능 제공을 위해 기기 내부에 저장하거나 일시적으로 처리합니다.</p>
-  <ul>
-    <li>사용자가 기록한 터치 좌표, 실행 순서, 지연 시간과 반복 횟수</li>
-    <li>사용자가 선택한 실행 앱의 이름과 패키지명</li>
-    <li>감시 영역 좌표와 사용자가 확인하거나 수정한 목표 글자</li>
-    <li>광고 시청 횟수, 보상 시간과 앱 설정</li>
-    <li>실행 중 화면 변경을 확인하기 위한 앱 패키지명과 이벤트 발생 시점</li>
-  </ul>
-  <p>이 정보는 개발자 서버로 전송되지 않습니다. 매크로 정보는 사용자가 앱에서 삭제할 때까지 기기에 보관되며, 앱을 삭제하면 앱 내부 정보도 함께 삭제됩니다.</p>
-
-  <h2>2. 화면 캡처와 글자 인식</h2>
-  <p>일반 모드의 글자 감시 기능을 사용하면 Android가 화면 공유 동의를 요청합니다. 앱은 사용자가 지정한 영역의 화면 픽셀을 캡처하고 기기 안에 포함된 Tesseract OCR로 글자를 인식합니다.</p>
-  <p>화면 캡처 이미지와 OCR 처리는 기기 안에서 이루어지며 개발자나 외부 서버로 전송되지 않습니다. 처리 중인 이미지는 글자 인식이 끝나면 메모리에서 해제합니다. 사용자가 확인하거나 수정한 목표 글자와 감시 영역 좌표만 매크로 설정으로 기기에 저장합니다.</p>
-
-  <h2>3. 접근성 서비스</h2>
-  <p>앱은 사용자가 직접 기록한 위치와 순서에 따라 다른 앱 화면에 터치를 전달하고, 실행·종료 조작 패널을 화면 위에 표시하기 위해 Android 접근성 서비스를 사용합니다.</p>
-  <p>실행 중에는 글자 검사 시점을 정하기 위해 화면 변경 이벤트의 앱 패키지명과 발생 시점을 일시적으로 처리합니다. 접근성 노드의 글자나 화면 요소 내용은 OCR 결과로 읽지 않습니다. 접근성으로 처리한 정보는 파일에 저장하거나 외부로 전송하거나 광고에 사용하지 않습니다. 사용자는 Android 설정에서 언제든지 접근성 권한을 해제할 수 있습니다.</p>
-
-  <h2>4. 광고 서비스에서 처리하는 정보</h2>
-  <p>무료 버전은 광고 제공을 위해 Google Mobile Ads SDK를 사용합니다. Google은 광고 제공, 분석, 사기 방지, 보안 및 규정 준수를 위해 다음 정보를 자동으로 수집하고 공유할 수 있습니다.</p>
-  <ul>
-    <li>IP 주소를 이용한 대략적인 위치</li>
-    <li>앱 실행, 터치, 광고 동영상 시청 등의 앱 상호작용</li>
-    <li>앱과 광고 SDK의 성능 및 진단 정보</li>
-    <li>Android 광고 ID, 앱 세트 ID 등의 기기 또는 기타 식별자</li>
-  </ul>
-  <p>광고 서비스로 전송되는 정보는 전송 과정에서 암호화됩니다. 자세한 내용은 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>과 <a href="https://policies.google.com/technologies/ads">Google 광고 관련 안내</a>에서 확인할 수 있습니다.</p>
-
-  <h2>5. 권한 이용 목적</h2>
-  <ul>
-    <li><strong>다른 앱 위에 표시:</strong> 매크로 기록·실행·종료 버튼과 감시 영역 선택 화면 표시</li>
-    <li><strong>화면 캡처:</strong> 사용자가 선택한 화면 영역의 기기 내 글자 인식</li>
-    <li><strong>접근성:</strong> 사용자가 기록한 터치 실행과 화면 변경 시점 확인</li>
-    <li><strong>알림·진동:</strong> 목표 글자 감지 또는 실행 완료 알림</li>
-    <li><strong>방해 금지 정책 접근:</strong> 사용자가 실행할 때 선택한 상단 알림 배너 숨김</li>
-    <li><strong>인터넷:</strong> 무료 버전의 광고 요청과 표시</li>
-    <li><strong>배터리 최적화 제외 요청:</strong> 장시간 실행 중 서비스 중단 방지</li>
-  </ul>
-
-  <h2>6. 백업 파일</h2>
-  <p>앱에는 개발자 서버나 클라우드 자동 백업 기능이 없습니다. 사용자가 파일 저장 기능으로 만든 백업에는 매크로 이름, 그룹과 순서, 터치 좌표·시간·반복 설정, 실행 앱, 감시 영역과 목표 글자가 포함될 수 있습니다. 백업 파일의 저장 위치와 복사·삭제는 사용자가 직접 관리합니다.</p>
-
-  <h2>7. 보유 기간과 삭제</h2>
-  <p>앱 내부에 저장된 매크로와 설정은 사용자가 삭제하거나 앱을 제거할 때까지 보관됩니다. 사용자는 앱 목록에서 매크로를 삭제할 수 있습니다. 앱을 제거하면 앱 내부 데이터가 삭제됩니다. 외부 저장소에 직접 내보낸 백업 파일은 사용자가 파일 관리자를 통해 삭제해야 합니다.</p>
-  <p>광고 서비스에서 처리하는 정보의 보유 및 삭제는 Google 정책과 사용자의 광고 개인정보 보호 설정에 따릅니다. Android 설정에서 광고 ID를 재설정하거나 삭제할 수 있습니다.</p>
-
-  <h2>8. 아동의 개인정보</h2>
-  <p>앱은 아동을 대상으로 개인정보를 요청하거나 회원가입 기능을 제공하지 않습니다. Play Console에서 설정한 대상 연령과 광고 설정은 실제 배포 설정에 맞게 적용합니다.</p>
-
-  <h2>9. 방침 변경</h2>
-  <p>앱 기능, 사용 권한, 외부 SDK 또는 데이터 처리 방식이 변경되면 본 방침을 수정하고 시행일을 갱신합니다.</p>
-
-  <h2>10. 문의</h2>
-  <p>개인정보처리방침과 앱의 데이터 처리에 관한 문의는 <a href="mailto:studio.jurureuk@gmail.com">studio.jurureuk@gmail.com</a>으로 접수할 수 있습니다.</p>
-</article>
-</main>
-</body>
-</html>
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ChuChu Macro / 츄츄매크로 Privacy Policy</title><style>body{font-family:Arial,sans-serif;color:#243047;background:#f5f7fb;line-height:1.75;margin:0}main{max-width:900px;margin:auto;padding:24px}article{background:white;border-radius:16px;padding:28px;margin:24px 0}h1,h2{line-height:1.35;color:#174ea6}a{color:#1759b5;overflow-wrap:anywhere}nav{position:sticky;top:0;padding:14px;background:#fff;border-bottom:1px solid #ddd}ul{padding-left:24px}@media(max-width:600px){main{padding:12px}article{padding:20px}h1{font-size:25px}}</style></head><body><nav><a href="#ko">한국어</a> · <a href="#en">English</a></nav><main><article id="ko" lang="ko"><h1 id="section">개인정보처리방침</h1>
+<p><strong>시행일:</strong> 2026년 11월 8일
+<strong>앱 이름:</strong> 츄츄 매크로
+<strong>개발자명:</strong> 주르륵
+<strong>문의:</strong> studio.jurureuk@gmail.com
+<strong>개발자 웹사이트:</strong> <a href="https://studiojurureuk-coder.github.io/">https://studiojurureuk-coder.github.io/</a></p>
+<p>츄츄 매크로는 사용자가 직접 기록한 화면 터치 동작을 실행하고, 사용자가 선택한 화면 영역의 글자를 기기 안에서 인식하는 자동화 앱입니다. 이 방침은 앱에서 처리하는 정보와 이용 목적, 삭제 방법을 설명합니다.</p>
+<h2 id="section-1">1. 앱이 기기 안에서 처리하는 정보</h2>
+<p>앱은 다음 정보를 기능 제공을 위해 기기 내부에 저장하거나 일시적으로 처리합니다.</p>
+<ul>
+<li>사용자가 기록한 터치 좌표, 실행 순서, 지연 시간과 반복 횟수</li>
+<li>사용자가 선택한 실행 앱의 이름과 패키지명</li>
+<li>감시 영역 좌표와 사용자가 확인하거나 수정한 목표 글자</li>
+<li>광고 시청 횟수, 보상 시간과 앱 설정</li>
+<li>실행 중 화면 변경을 확인하기 위한 앱 패키지명과 이벤트 발생 시점</li>
+</ul>
+<p>이 정보는 개발자 서버로 전송되지 않습니다. 매크로 정보는 사용자가 앱에서 삭제할 때까지 기기에 보관되며, 앱을 삭제하면 앱 내부 정보도 함께 삭제됩니다.</p>
+<h2 id="section-2">2. 화면 캡처와 글자 인식</h2>
+<p>일반 모드의 글자 감시 기능을 사용하면 Android가 화면 공유 동의를 요청합니다. 앱은 사용자가 지정한 영역의 화면 픽셀을 캡처하고 기기 안의 ML Kit 한국어 인식기와 Tesseract 한국어·영어 모델로 글자를 인식합니다.</p>
+<p>화면 캡처 이미지와 OCR 처리는 기기 안에서 이루어지며 개발자나 외부 서버로 전송되지 않습니다. 인식은 사용자가 지정한 박스 안에서만 진행하며, 박스 바깥으로 자동 확장하지 않습니다. 처리 중인 이미지는 글자 인식이 끝나면 메모리에서 해제합니다. 사용자가 확인하거나 수정한 목표 글자와 감시 영역 좌표만 매크로 설정으로 기기에 저장합니다.</p>
+<p>ML Kit SDK는 화면 이미지의 로컬 인식과 별도로 기기·앱 정보, 설치 단위 식별자, 처리 성능·설정·오류 등의 진단 정보를 처리할 수 있습니다. 자세한 항목은 <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit 데이터 공개</a>를 확인하세요.</p>
+<h2 id="section-3">3. 접근성 서비스</h2>
+<p>앱은 사용자가 직접 기록한 위치와 순서에 따라 다른 앱 화면에 터치를 전달하고, 실행·종료 조작 패널을 화면 위에 표시하기 위해 Android 접근성 서비스를 사용합니다.</p>
+<p>실행 중에는 글자 검사 시점을 정하기 위해 화면 변경 이벤트의 앱 패키지명과 발생 시점을 일시적으로 처리합니다. 접근성 노드의 글자나 화면 요소 내용은 OCR 결과로 읽지 않습니다. 접근성으로 처리한 정보는 파일에 저장하거나 외부로 전송하거나 광고에 사용하지 않습니다. 알람 중 음량 버튼 입력은 소리·진동을 중지하는 데 사용하며, 해당 입력 내용을 외부로 전송하지 않습니다. 사용자는 Android 설정에서 언제든지 접근성 권한을 해제할 수 있습니다.</p>
+<h2 id="section-4">4. 광고 서비스에서 처리하는 정보</h2>
+<p>무료 버전은 광고 제공을 위해 Google Mobile Ads SDK를 사용합니다. Google은 광고 제공, 분석, 사기 방지, 보안 및 규정 준수를 위해 다음 정보를 자동으로 수집하고 공유할 수 있습니다.</p>
+<ul>
+<li>IP 주소를 이용한 대략적인 위치</li>
+<li>앱 실행, 터치, 광고 동영상 시청 등의 앱 상호작용</li>
+<li>앱과 광고 SDK의 성능 및 진단 정보</li>
+<li>Android 광고 ID, 앱 세트 ID 등의 기기 또는 기타 식별자</li>
+</ul>
+<p>광고 서비스로 전송되는 정보는 전송 과정에서 암호화됩니다. 광고 데이터의 구체적인 처리 방법은 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>과 <a href="https://policies.google.com/technologies/ads">Google 광고 관련 안내</a>에서 확인할 수 있습니다.</p>
+<h2 id="section-5">4-1. 오류 기록과 문제 신고</h2>
+<p>기기 모델·OS·앱 버전·오류 종류와 코드 위치·일부 실행 진행 기록·신고 ID를 기기 안에 보관합니다. 자동 전송은 기본 꺼짐이며 사용자가 켜면 HTTPS로 Google Apps Script/시트 수신기에 전송할 수 있습니다. 사용자가 직접 작성한 문제 설명은 미리보기 후 제출한 경우 전송됩니다. 인터넷 실패 시 실행 중 또는 다음 앱 시작 때 재시도합니다.</p>
+<p>자동 진단에는 화면 이미지·인식 글자·목표 글자·좌표·매크로 이름·다른 앱 이름 및 예외 메시지를 넣지 않습니다. OCR 오류 보고에는 인식기 이름(ML Kit 또는 Tesseract), 발견·미발견·오류 구분, 처리 시간만 포함할 수 있습니다. 이 엔진별 기록은 OCR 오류 보고를 만들 때만 최근 메모리 기록에서 첨부하며, 수동 신고나 OCR과 무관한 오류 보고에는 첨부하지 않습니다. 수동 설명에는 민감한 내용을 입력하지 마세요. 로컬 대기 기록은 최대 100개·7일이며 설정에서 삭제할 수 있습니다. 로컬 삭제는 이미 전송된 기록의 삭제를 뜻하지 않습니다. 전송된 신고는 오류 분석과 문의 대응을 위해 개발자의 Google 시트에 보관됩니다. 현재 일정 기간 후 자동 삭제를 보장하지 않으며, 삭제를 원하면 신고 번호와 함께 아래 이메일로 요청할 수 있습니다. 전송 기록 관련 문의는 아래 개발자 이메일로 접수할 수 있습니다.</p>
+<h2 id="section-6">5. 권한 이용 목적</h2>
+<ul>
+<li>다른 앱 위에 표시: 매크로 기록·실행·종료 버튼과 감시 영역 선택 화면 표시</li>
+<li>화면 캡처: 사용자가 선택한 화면 영역의 기기 내 글자 인식</li>
+<li>접근성: 기록한 터치 실행, 화면 변경 시점 확인 및 알람 중 음량 버튼 처리</li>
+<li>알림·진동: 목표 글자 감지 또는 실행 완료 알림</li>
+<li>방해 금지 정책 접근: 사용자가 실행할 때 선택한 상단 알림 배너 숨김</li>
+<li>전화 상태: 통화 중 매크로 일시정지와 종료 후 재개. 전화번호·통화 내역은 읽지 않음</li>
+<li>인터넷: 광고·SDK 관련 통신 및 사용자가 선택한 오류 신고 전송</li>
+<li>배터리 최적화 제외 요청: 장시간 실행 중 서비스 중단 방지</li>
+</ul>
+<h2 id="section-7">6. 백업 파일</h2>
+<p>매크로를 개발자 서버나 클라우드로 자동 백업하지 않습니다. 기기 안의 다운로드/ChuChuMacro 폴더에 매크로 변경 시 자동 백업을 저장하며, 현재 설치에서 생성한 최근 10개를 보관합니다. 자동 백업과 직접 저장한 백업에는 매크로 이름, 그룹과 순서, 터치 좌표·시간·반복 설정, 실행 앱, 감시 영역과 목표 글자가 포함될 수 있습니다. 백업은 외부로 자동 전송되지 않습니다. 앱을 삭제해도 외부 백업 파일은 남으며, 사용자가 파일 관리자에서 삭제할 수 있습니다. 이전 설치에서 생성한 백업 파일은 자동 삭제하지 않습니다.</p>
+<h2 id="section-8">7. 보유 기간과 삭제</h2>
+<p>앱 내부에 저장된 매크로와 설정은 사용자가 삭제하거나 앱을 제거할 때까지 보관됩니다. 사용자는 앱 목록에서 매크로를 삭제할 수 있습니다. 앱을 제거하면 앱 내부 데이터가 삭제됩니다. 외부 저장소에 직접 내보낸 백업 파일은 사용자가 파일 관리자를 통해 삭제해야 합니다.</p>
+<p>SDK 및 광고 서비스에서 처리하는 정보의 보유 및 삭제는 Google 정책과 사용자의 광고 개인정보 보호 설정에 따릅니다. Android 설정에서 광고 ID를 재설정하거나 삭제할 수 있습니다.</p>
+<h2 id="section-9">8. 아동의 개인정보</h2>
+<p>앱은 아동을 대상으로 개인정보를 요청하거나 회원가입 기능을 제공하지 않습니다. Play Console에서 설정한 대상 연령과 광고 설정은 실제 배포 설정에 맞게 적용합니다.</p>
+<h2 id="section-10">9. 방침 변경</h2>
+<p>앱 기능, 사용 권한, 외부 SDK 또는 데이터 처리 방식이 변경되면 본 방침을 수정하고 시행일을 갱신합니다.</p>
+<h2 id="section-11">10. 문의</h2>
+<p>개인정보처리방침과 앱의 데이터 처리에 관한 문의는 아래 연락처로 접수할 수 있습니다.</p>
+<ul>
+<li>개발자: 주르륵</li>
+<li>이메일: studio.jurureuk@gmail.com</li>
+<li>웹사이트: <a href="https://studiojurureuk-coder.github.io/">https://studiojurureuk-coder.github.io/</a></li>
+</ul>
+</article><article id="en" lang="en"><h1 id="chuchu-macro-privacy-policy">ChuChu Macro Privacy Policy</h1>
+<p>Effective date: 8 November 2026.</p>
+<p>App: ChuChu Macro (츄츄매크로)
+Developer: JuRuReuk (주르륵)
+Contact: studio.jurureuk@gmail.com
+Website: <a href="https://studiojurureuk-coder.github.io/">https://studiojurureuk-coder.github.io/</a></p>
+<p>ChuChu Macro repeats screen taps recorded or configured by the user and recognizes words in a user-selected screen region on the device.</p>
+<h2 id="information-processed-on-your-device">1. Information processed on your device</h2>
+<p>The app stores tap positions, step order, intervals, repeat counts, selected app names and package names, detection regions, target words, advertising rewards and app preferences. During execution it temporarily processes the package name and timing of screen-change events. Macro content is not automatically sent to the developer. Saved macros remain on the device until you delete them or uninstall the app.</p>
+<h2 id="screen-capture-and-word-recognition">2. Screen capture and word recognition</h2>
+<p>Android asks for screen-capture consent when you use word detection. The app processes pixels inside your selected region using on-device ML Kit and Tesseract recognition. Captured images and recognized words are not uploaded to the developer. Processing images are released after recognition; your configured target words and region are saved with your macro.</p>
+<p>Separately from on-device image processing, ML Kit may process device and app information, installation identifiers, performance, configuration and error diagnostics. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">https://developers.google.com/ml-kit/android-data-disclosure</a> .</p>
+<h2 id="accessibility-service">3. Accessibility service</h2>
+<p>Accessibility is used to perform taps at positions and in the order you specify, display controls, observe screen-change event timing during execution, and handle volume keys to stop an alert. The app does not use accessibility-node text as its OCR result. Accessibility event contents are not stored or transmitted for advertising. You can disable the service in Android settings at any time.</p>
+<h2 id="advertising">4. Advertising</h2>
+<p>The free version uses Google Mobile Ads. Google may collect or share approximate location inferred from IP addresses, app interactions, performance and diagnostic information, advertising IDs and other device or installation identifiers for advertising, analytics, security and fraud prevention. Advertising data is encrypted in transit. See <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> and <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a> .</p>
+<h2 id="diagnostics-and-problem-reports">5. Diagnostics and problem reports</h2>
+<p>The app can keep device model, OS and app versions, error categories, code locations, selected execution events and report identifiers locally. Automatic diagnostic transmission is off by default. If you enable it, reports may be transmitted over HTTPS to the developer's Google Apps Script/Google Sheets receiver. A problem description you write is sent only when you submit the previewed report. Failed transmissions may be retried.</p>
+<p>Automatic diagnostic reports exclude screenshots, recognized text, target words, tap coordinates, macro names, other app names and exception messages. OCR error reports may include the engine name, a found/not-found/error result and processing time from recent in-memory records. These OCR details are attached only to OCR error reports. Do not put sensitive information in a written problem description.</p>
+<p>The local queue is limited to 100 reports and seven days and can be cleared in the app. Clearing local reports does not delete reports already transmitted. Contact the developer regarding transmitted reports. Submitted reports are kept in the developer's Google Sheet for error analysis and support. Automatic deletion after a fixed period is not currently guaranteed. To request deletion, email the contact address below and include your report ID.</p>
+<h2 id="permissions">6. Permissions</h2>
+<ul>
+<li>Display over other apps: show macro controls and editing tools.</li>
+<li>Screen capture: recognize words in the selected region on the device.</li>
+<li>Accessibility: perform configured taps and check screen-change timing.</li>
+<li>Notifications and vibration: report execution status and target-word alerts.</li>
+<li>Do Not Disturb access: reduce notification banners during a run when selected.</li>
+<li>Phone status: pause during calls and resume afterwards; the app does not read phone numbers or call history.</li>
+<li>Internet: advertising, SDK communication and user-enabled diagnostic reports.</li>
+<li>Battery optimization exemption: help services continue during longer runs.</li>
+</ul>
+<h2 id="backups">7. Backups</h2>
+<p>Macros are not automatically backed up to a developer server or cloud. Automatic backups are stored locally in Downloads/ChuChuMacro. The current installation retains its most recent ten automatic backups. Exported and automatic backups may contain macro names, groups, order, tap positions, timing, repeats, selected apps, detection regions and target words. Backups are not automatically uploaded. External backup files can remain after uninstalling; you can delete them using a file manager.</p>
+<h2 id="retention-and-deletion">8. Retention and deletion</h2>
+<p>You can delete macros in the app. Uninstalling removes app-private data but may leave external backup files. Google SDK and advertising data are handled under Google's policies and your privacy settings. Android settings let you reset or delete the advertising ID.</p>
+<h2 id="children-changes-and-contact">9. Children, changes and contact</h2>
+<p>The app does not offer account registration or ask children to provide personal information.  This policy will be updated when functionality, permissions, SDKs or data processing changes. Contact studio.jurureuk@gmail.com with privacy questions.</p>
+</article></main></body></html>
